@@ -116,9 +116,9 @@ export function App() {
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
             {adapters.map((a) => (
               <article key={a.id} className="rounded-md border border-border bg-surface p-4">
-                <div className="flex items-center justify-between gap-2 mb-2">
-                  <h3 className="font-medium text-sm">{a.name}</h3>
-                  <code className="label-mono">{a.id}</code>
+                <div className="flex items-start justify-between gap-3 mb-2">
+                  <h3 className="font-medium text-sm leading-snug min-w-0">{a.name}</h3>
+                  <code className="label-mono whitespace-nowrap shrink-0 mt-0.5">{a.id}</code>
                 </div>
                 <p className="text-sm text-text-muted leading-relaxed mb-3">{a.description}</p>
                 <div className="space-y-1">
